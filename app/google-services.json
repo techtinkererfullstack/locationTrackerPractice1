@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "768420500452",
+    "project_id": "nsdajob3practice1",
+    "storage_bucket": "nsdajob3practice1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768420500452:android:5f9d633e637b2342efedf1",
+        "android_client_info": {
+          "package_name": "com.example.nsdajob3practice1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7-gxeLLMPh5ubq_mDclpe9gSjVaWW0cQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
