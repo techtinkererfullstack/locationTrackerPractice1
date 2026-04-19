@@ -1,3 +1,24 @@
 <resources>
     <string name="app_name">NsdaJob3practice1</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="home">Home</string>
+    <string name="welcome_user">Welcome User</string>
+    <string name="view_and_manage_your_profile">View and manage your profile</string>
+    <string name="view_profile">View Profile</string>
+    <string name="friend_list">Friend List</string>
+    <string name="view_map">View Map</string>
+    <string name="my_profile">My Profile</string>
+    <string name="phone">Phone</string>
+    <string name="address">Address</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="logout">Logout</string>
+    <string name="add_friend">Add Friend</string>
+    <string name="user_name">User Name</string>
+    <string name="online">Online</string>
+    <string name="search_location">Search location</string>
+    <string name="my_location">My Location</string>
 </resources>
