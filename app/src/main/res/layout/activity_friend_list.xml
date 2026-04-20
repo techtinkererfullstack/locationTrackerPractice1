@@ -149,10 +149,10 @@
             android:contentDescription="Profile"
             android:src="@drawable/ic_person"
             android:visibility="gone"
-            app:backgroundTint="@color/greenPrimary"
+            app:backgroundTint="@color/primary"
             app:fabSize="mini"
-            app:rippleColor="@color/greenPrimaryDark"
-            app:tint="@color/white" />
+            app:rippleColor="@color/lavender_dark"
+            app:tint="@color/secondary" />
 
         <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/fabShowMap"
@@ -162,10 +162,10 @@
             android:contentDescription="Map"
             android:src="@drawable/ic_map"
             android:visibility="gone"
-            app:backgroundTint="@color/greenPrimary"
+            app:backgroundTint="@color/primary"
             app:fabSize="mini"
-            app:rippleColor="@color/greenPrimaryDark"
-            app:tint="@color/white" />
+            app:rippleColor="@color/lavender_dark"
+            app:tint="@color/secondary" />
 
         <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/fabLogout"
@@ -173,12 +173,12 @@
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
             android:contentDescription="Logout"
-            android:src="@drawable/ic_logout"
+            android:src="@drawable/ic_map"
             android:visibility="gone"
-            app:backgroundTint="@color/greenPrimary"
+            app:backgroundTint="@color/primary"
             app:fabSize="mini"
-            app:rippleColor="@color/greenPrimaryDark"
-            app:tint="@color/white" />
+            app:rippleColor="@color/lavender_dark"
+            app:tint="@color/secondary" />
 
         <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/fabMain"
@@ -186,11 +186,11 @@
             android:layout_height="wrap_content"
             android:layout_marginBottom="34dp"
             android:contentDescription="Menu"
-            android:src="@drawable/ic_dashboard"
-            app:backgroundTint="@color/greenPrimaryDark"
-            app:elevation="10dp"
-            app:rippleColor="@color/greenLight"
-            app:tint="@color/white" />
+            android:src="@drawable/ic_menu"
+            app:backgroundTint="@color/primary"
+            app:fabSize="mini"
+            app:rippleColor="@color/lavender_dark"
+            app:tint="@color/on_primary" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
