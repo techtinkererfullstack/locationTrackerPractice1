@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="lavender_dark">#BE9FE1</color>
+    <color name="lavender_mid">#C9B6E4</color>
+    <color name="lavender_light">#E1CCEC</color>
+    <color name="lavender_ghost">#F1F1F6</color>
+    <color name="primary">@color/lavender_dark</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">@color/lavender_mid</color>
+    <color name="on_secondary">#1D1B20</color>
+
+    <color name="tertiary">@color/lavender_light</color>
+
+    <color name="background">@color/lavender_ghost</color>
+    <color name="on_background">#1D1B20</color>
+    <color name="surface">@color/lavender_ghost</color>
+    <color name="on_surface">#1D1B20</color>
 </resources>
